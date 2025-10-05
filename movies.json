@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "title": "Inception",
+    "youtubeUrl": "https://www.youtube.com/watch?v=YoHD9XEInc0",
+    "thumbnail": "https://img.youtube.com/vi/YoHD9XEInc0/hqdefault.jpg",
+    "category": "Sci-Fi"
+  },
+  {
+    "id": 2,
+    "title": "Interstellar",
+    "youtubeUrl": "https://www.youtube.com/watch?v=zSWdZVtXT7E",
+    "thumbnail": "https://img.youtube.com/vi/zSWdZVtXT7E/hqdefault.jpg",
+    "category": "Sci-Fi"
+  },
+  {
+    "id": 3,
+    "title": "The Dark Knight",
+    "youtubeUrl": "https://www.youtube.com/watch?v=EXeTwQWrcwY",
+    "thumbnail": "https://img.youtube.com/vi/EXeTwQWrcwY/hqdefault.jpg",
+    "category": "Action"
+  },
+  {
+    "id": 4,
+    "title": "Avengers: Endgame",
+    "youtubeUrl": "https://www.youtube.com/watch?v=TcMBFSGVi1c",
+    "thumbnail": "https://img.youtube.com/vi/TcMBFSGVi1c/hqdefault.jpg",
+    "category": "Action"
+  },
+  {
+    "id": 5,
+    "title": "The Lion King (1994)",
+    "youtubeUrl": "https://www.youtube.com/watch?v=7TavVZMewpY",
+    "thumbnail": "https://img.youtube.com/vi/7TavVZMewpY/hqdefault.jpg",
+    "category": "Animation"
+  },
+  {
+    "id": 6,
+    "title": "Frozen II",
+    "youtubeUrl": "https://www.youtube.com/watch?v=bwzLiQZDw2I",
+    "thumbnail": "https://img.youtube.com/vi/bwzLiQZDw2I/hqdefault.jpg",
+    "category": "Animation"
+  },
+  {
+    "id": 7,
+    "title": "Joker (2019)",
+    "youtubeUrl": "https://www.youtube.com/watch?v=zAGVQLHvwOY",
+    "thumbnail": "https://img.youtube.com/vi/zAGVQLHvwOY/hqdefault.jpg",
+    "category": "Drama"
+  },
+  {
+    "id": 8,
+    "title": "Parasite (2019)",
+    "youtubeUrl": "https://www.youtube.com/watch?v=5xH0HfJHsaY",
+    "thumbnail": "https://img.youtube.com/vi/5xH0HfJHsaY/hqdefault.jpg",
+    "category": "Thriller"
+  },
+  {
+    "id": 9,
+    "title": "Spider-Man: No Way Home",
+    "youtubeUrl": "https://www.youtube.com/watch?v=JfVOs4VSpmA",
+    "thumbnail": "https://img.youtube.com/vi/JfVOs4VSpmA/hqdefault.jpg",
+    "category": "Action"
+  },
+  {
+    "id": 10,
+    "title": "The Matrix Resurrections",
+    "youtubeUrl": "https://www.youtube.com/watch?v=9ix7TUGVYIo",
+    "thumbnail": "https://img.youtube.com/vi/9ix7TUGVYIo/hqdefault.jpg",
+    "category": "Sci-Fi"
+  }
+]
